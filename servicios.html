@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Servicios de LABORAL360 - Cálculos de aguinaldos, quinquenios, indemnizaciones y finiquitos">
+    <meta name="keywords" content="aguinaldos, quinquenios, indemnizaciones, finiquitos, cálculos laborales, Bolivia">
+    <title>Servicios - LABORAL360</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#34D399',
+                        secondary: '#6EE7B7',
+                        dark: '#1F2937',
+                        light: '#D1FAE5',
+                        accent: '#FFFFE3',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans antialiased">
+    
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-primary hover:text-secondary transition">LABORAL360</a>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-primary transition border-animate">Inicio</a>
+                    <a href="nosotros.html" class="text-gray-700 hover:text-primary transition border-animate">Nosotros</a>
+                    <a href="servicios.html" class="text-primary font-semibold border-animate">Servicios</a>
+                    <a href="contacto.html" class="text-gray-700 hover:text-primary transition border-animate">Contacto</a>
+                </div>
+                
+                <button id="menu-toggle" class="md:hidden text-gray-700 hover:text-primary focus:outline-none">
+                    <div class="hamburger">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </div>
+                </button>
+            </div>
+            
+            <div id="mobile-menu" class="hidden md:hidden pb-4 animate-slide-down">
+                <a href="index.html" class="block py-2 text-gray-700 hover:text-primary">Inicio</a>
+                <a href="nosotros.html" class="block py-2 text-gray-700 hover:text-primary">Nosotros</a>
+                <a href="servicios.html" class="block py-2 text-primary font-semibold">Servicios</a>
+                <a href="contacto.html" class="block py-2 text-gray-700 hover:text-primary">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-20 gradient-hero py-12">
+        <div class="max-w-4xl mx-auto px-4 text-center animate-fade-in">
+            <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">Nuestros Servicios</h1>
+            <p class="text-xl text-gray-700">Soluciones profesionales para la gestión de recursos humanos</p>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 scroll-reveal">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Cálculos Laborales Precisos</h2>
+                <p class="text-lg text-gray-600">Herramientas digitales para facilitar tu gestión de RRHH</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Tarjeta Aguinaldos -->
+                <article class="bg-gradient-to-br from-accent to-light rounded-2xl p-6 card-3d shadow-glow-hover scroll-reveal group">
+                    <div class="bg-primary rounded-2xl p-4 w-20 h-20 flex items-center justify-center mb-6 shadow-glow mx-auto group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3 text-center">Aguinaldos</h3>
+                    <p class="text-gray-700 mb-6 text-center leading-relaxed">Cálculo preciso del aguinaldo de Navidad según la normativa laboral boliviana vigente.</p>
+                    
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-gray-600">Cálculo automático</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-gray-600">Base legal actualizada</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-gray-600">Reporte detallado</span>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-primary text-white px-6 py-3 rounded-lg font-semibold btn-hover-lift shadow-lg hover:shadow-xl transition-all">
+                        Calcular Ahora
+                    </button>
+                </article>
+
+                <!-- Tarjeta Quinquenios -->
+                <article class="bg-gradient-to-br from-accent to-light rounded-2xl p-6 card-3d shadow-glow-hover scroll-reveal group">
+                    <div class="bg-primary rounded-2xl p-4 w-20 h-20 flex items-center justify-center mb-6 shadow-glow mx-auto group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3 text-center">Quinquenios</h3>
+                    <p class="text-gray-700 mb-6 text-center leading-relaxed">Cálculo de antigüedad laboral y bonos por años de servicio cumplidos.</p>
+                    
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-gray-600">Años de servicio</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-gray-600">Bonificaciones exactas</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-gray-600">Historial completo</span>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-primary text-white px-6 py-3 rounded-lg font-semibold btn-hover-lift shadow-lg hover:shadow-xl transition-all">
+                        Calcular Ahora
+                    </button>
+                </article>
+
+                <!-- Tarjeta Indemnizaciones -->
+                <article class="bg-gradient-to-br from-accent to-light rounded-2xl p-6 card-3d shadow-glow-hover scroll-reveal group">
+                    <div class="bg-primary rounded-2xl p-4 w-20 h-20 flex items-center justify-center mb-6 shadow-glow mx-auto group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3 text-center">Indemnizaciones</h3>
+                    <p class="text-gray-700 mb-6 text-center leading-relaxed">Cálculo de indemnizaciones por tiempo de servicios y desahucio laboral.</p>
+                    
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-gray-600">Tiempo de servicio</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-gray-600">Desahucio incluido</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-gray-600">Marco legal vigente</span>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-primary text-white px-6 py-3 rounded-lg font-semibold btn-hover-lift shadow-lg hover:shadow-xl transition-all">
+                        Calcular Ahora
+                    </button>
+                </article>
+
+                <!-- Tarjeta Finiquitos -->
+                <article class="bg-gradient-to-br from-accent to-light rounded-2xl p-6 card-3d shadow-glow-hover scroll-reveal group">
+                    <div class="bg-primary rounded-2xl p-4 w-20 h-20 flex items-center justify-center mb-6 shadow-glow mx-auto group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-12 h-12 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 mb-3 text-center">Finiquitos</h3>
+                    <p class="text-gray-700 mb-6 text-center leading-relaxed">Liquidación completa de beneficios sociales al término de la relación laboral.</p>
+                    
+                    <div class="space-y-3 mb-6">
+                        <div class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-gray-600">Cálculo integral</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-gray-600">Todos los beneficios</span>
+                        </div>
+                        <div class="flex items-start gap-2">
+                            <svg class="w-5 h-5 text-primary flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-sm text-gray-600">Documento oficial</span>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-primary text-white px-6 py-3 rounded-lg font-semibold btn-hover-lift shadow-lg hover:shadow-xl transition-all">
+                        Calcular Ahora
+                    </button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12 scroll-reveal">
+                <div class="text-center mb-8">
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">¿Por Qué Usar Nuestros Servicios?</h2>
+                    <p class="text-lg text-gray-600">Beneficios de trabajar con LABORAL360</p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="bg-primary rounded-full p-4 w-16 h-16 flex items-center justify-center mx-auto mb-4 shadow-glow">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Rápido y Eficiente</h3>
+                        <p class="text-gray-600">Obtén resultados precisos en minutos, ahorrando tiempo valioso</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-primary rounded-full p-4 w-16 h-16 flex items-center justify-center mx-auto mb-4 shadow-glow">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">100% Confiable</h3>
+                        <p class="text-gray-600">Basado en la legislación laboral boliviana actualizada</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="bg-primary rounded-full p-4 w-16 h-16 flex items-center justify-center mx-auto mb-4 shadow-glow">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Seguro y Confidencial</h3>
+                        <p class="text-gray-600">Tus datos están protegidos con los más altos estándares de seguridad</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-gradient-to-br from-primary to-secondary text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center scroll-reveal">
+            <h2 class="text-3xl sm:text-4xl font-bold mb-6">¿Necesitas Asesoría Personalizada?</h2>
+            <p class="text-xl mb-8 leading-relaxed">Nuestro equipo de especialistas está listo para ayudarte con consultas más complejas o servicios de consultoría integral en recursos humanos.</p>
+            <a href="contacto.html" class="inline-block bg-white text-primary px-8 py-4 rounded-lg font-semibold text-lg btn-hover-lift shadow-xl hover:shadow-2xl transition-all">
+                Contactar a un Especialista
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">LABORAL360</h3>
+                    <p class="text-gray-400">Plataforma de asesoría en Recursos Humanos en Santa Cruz de la Sierra</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Enlaces Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary transition">Inicio</a></li>
+                        <li><a href="nosotros.html" class="text-gray-400 hover:text-primary transition">Nosotros</a></li>
+                        <li><a href="servicios.html" class="text-gray-400 hover:text-primary transition">Servicios</a></li>
+                        <li><a href="contacto.html" class="text-gray-400 hover:text-primary transition">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Santa Cruz de la Sierra, Bolivia</li>
+                        <li>Email: info@laboral360.com</li>
+                        <li>Teléfono: +591 692731957</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 LABORAL360. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

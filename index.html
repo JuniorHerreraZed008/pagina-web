@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LABORAL360 - Plataforma de asesoría en Recursos Humanos en Santa Cruz de la Sierra">
+    <meta name="keywords" content="recursos humanos, finiquitos, aguinaldos, planillas, Santa Cruz">
+    <title>LABORAL360 - Asesoría en Recursos Humanos</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#34D399',
+                        secondary: '#6EE7B7',
+                        dark: '#1F2937',
+                        light: '#D1FAE5',
+                        accent: '#FFFFE3',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-sans antialiased">
+    
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-primary hover:text-secondary transition">LABORAL360</a>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-primary font-semibold border-animate">Inicio</a>
+                    <a href="nosotros.html" class="text-gray-700 hover:text-primary transition border-animate">Nosotros</a>
+                    <a href="servicios.html" class="text-gray-700 hover:text-primary transition border-animate">Servicios</a>
+                    <a href="contacto.html" class="text-gray-700 hover:text-primary transition border-animate">Contacto</a>
+                </div>
+                
+                <button id="menu-toggle" class="md:hidden text-gray-700 hover:text-primary focus:outline-none">
+                    <div class="hamburger">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </div>
+                </button>
+            </div>
+            
+            <div id="mobile-menu" class="hidden md:hidden pb-4 animate-slide-down">
+                <a href="index.html" class="block py-2 text-primary font-semibold hover:text-secondary">Inicio</a>
+                <a href="nosotros.html" class="block py-2 text-gray-700 hover:text-primary">Nosotros</a>
+                <a href="servicios.html" class="block py-2 text-gray-700 hover:text-primary">Servicios</a>
+                <a href="contacto.html" class="block py-2 text-gray-700 hover:text-primary">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-20 gradient-hero">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                <div class="text-center lg:text-left scroll-reveal">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
+                        Gestión de <span class="text-primary">Recursos Humanos</span> Simplificada
+                    </h1>
+                    <p class="text-lg sm:text-xl text-gray-700 mb-8">
+                        Plataforma digital integral para el cálculo de finiquitos, aguinaldos, planillas y asesoría profesional en RRHH en Santa Cruz de la Sierra
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="servicios.html" class="bg-primary text-white px-8 py-3 rounded-lg font-semibold btn-hover-lift shadow-glow">
+                            Explorar Servicios
+                        </a>
+                        <a href="contacto.html" class="bg-white text-primary px-8 py-3 rounded-lg font-semibold hover:bg-light transition border-2 border-primary ripple">
+                            Contactar Ahora
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="rounded-lg overflow-hidden shadow-xl image-hover-zoom scroll-reveal">
+                    <img src="imagenes/1.png" alt="Gestión de Recursos Humanos" class="w-full h-64 lg:h-96 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="text-center p-6 rounded-lg hover:shadow-xl transition card-3d scroll-reveal">
+                    <div class="bg-light w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 floating">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Transparencia</h3>
+                    <p class="text-gray-600">Información clara y comprensible en todos nuestros procesos</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-lg hover:shadow-xl transition card-3d scroll-reveal">
+                    <div class="bg-light w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 floating">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Innovación</h3>
+                    <p class="text-gray-600">Herramientas web modernas y responsivas para RRHH</p>
+                </div>
+                
+                <div class="text-center p-6 rounded-lg hover:shadow-xl transition card-3d scroll-reveal">
+                    <div class="bg-light w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 floating">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-2">Inclusión</h3>
+                    <p class="text-gray-600">Accesibilidad digital e igualdad de oportunidades</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-accent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 scroll-reveal">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Nuestros Servicios</h2>
+                <p class="text-lg text-gray-600">Soluciones integrales para la gestión de recursos humanos</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition card-3d image-hover-zoom scroll-reveal">
+                    <img src="imagenes/finiquito.webp" alt="Cálculo de Finiquitos" class="w-full h-40 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Cálculo de Finiquitos</h3>
+                        <p class="text-gray-600 mb-4">Herramienta digital precisa para el cálculo de finiquitos laborales</p>
+                        <a href="servicios.html" class="text-primary font-semibold hover:text-secondary transition shine">Ver más →</a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition card-3d image-hover-zoom scroll-reveal">
+                    <img src="imagenes/aguinaldo.jpg" alt="Aguinaldos" class="w-full h-40 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Aguinaldos</h3>
+                        <p class="text-gray-600 mb-4">Cálculo automatizado de aguinaldos según normativa vigente</p>
+                        <a href="servicios.html" class="text-primary font-semibold hover:text-secondary transition shine">Ver más →</a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition card-3d image-hover-zoom scroll-reveal">
+                    <img src="imagenes/sueldos.webp" alt="Planillas de Sueldos" class="w-full h-40 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Planillas de Sueldos</h3>
+                        <p class="text-gray-600 mb-4">Gestión completa de planillas de sueldos y beneficios sociales</p>
+                        <a href="servicios.html" class="text-primary font-semibold hover:text-secondary transition shine">Ver más →</a>
+                    </div>
+                </div>
+                
+                <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl transition card-3d image-hover-zoom scroll-reveal">
+                    <img src="imagenes/Consultoría RRHH.png" alt="Consultoría RRHH" class="w-full h-40 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Consultoría RRHH</h3>
+                        <p class="text-gray-600 mb-4">Asesoría profesional en gestión de talento y cumplimiento normativo</p>
+                        <a href="servicios.html" class="text-primary font-semibold hover:text-secondary transition shine">Ver más →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 gradient-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center scroll-reveal">
+            <h2 class="text-3xl sm:text-4xl font-bold text-white mb-6">¿Listo para optimizar tu gestión de RRHH?</h2>
+            <p class="text-xl text-white mb-8 opacity-90">Contáctanos hoy y descubre cómo podemos ayudarte</p>
+            <a href="contacto.html" class="inline-block bg-white text-primary px-8 py-3 rounded-lg font-semibold hover:bg-light transition shadow-lg btn-hover-lift">
+                Solicitar Consultoría Gratuita
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">LABORAL360</h3>
+                    <p class="text-gray-400">Plataforma de asesoría en Recursos Humanos en Santa Cruz de la Sierra</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Enlaces Rápidos</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-primary transition">Inicio</a></li>
+                        <li><a href="nosotros.html" class="text-gray-400 hover:text-primary transition">Nosotros</a></li>
+                        <li><a href="servicios.html" class="text-gray-400 hover:text-primary transition">Servicios</a></li>
+                        <li><a href="contacto.html" class="text-gray-400 hover:text-primary transition">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>Santa Cruz de la Sierra, Bolivia</li>
+                        <li>Email: info@laboral360.com</li>
+                        <li>Teléfono: +591 74813280</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 LABORAL360. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
